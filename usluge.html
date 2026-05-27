@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ŠapaCare — Usluge</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
+  body { background: #fefaf4; color: #2d3748; line-height: 1.6; min-height: 100vh; display: flex; flex-direction: column; }
+
+  header {
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.15);
+  }
+  header h1 {
+    color: #fff7ed;
+    font-size: 28px;
+    letter-spacing: 1.5px;
+    font-weight: 800;
+  }
+  nav ul { list-style: none; display: flex; gap: 28px; }
+  nav a {
+    color: #fff7ed;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+  }
+  nav a:hover { background: #fb923c; color: #1e3a8a; }
+
+  main {
+    flex: 1;
+    padding: 60px 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  main h2 {
+    text-align: center;
+    color: #1e3a8a;
+    font-size: 42px;
+    margin-bottom: 14px;
+  }
+  main .sub {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 50px;
+    font-size: 17px;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+  }
+  .card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 30px;
+    text-align: center;
+    border: 2px solid transparent;
+    transition: 0.3s;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(30, 58, 138, 0.08);
+  }
+  .card:hover {
+    transform: translateY(-8px);
+    border-color: #fb923c;
+    box-shadow: 0 15px 30px rgba(251, 146, 60, 0.2);
+  }
+  .card .icon {
+    font-size: 50px;
+    margin-bottom: 18px;
+  }
+  .card h3 {
+    color: #1e3a8a;
+    font-size: 22px;
+    margin-bottom: 12px;
+  }
+  .card p {
+    color: #475569;
+    font-size: 15px;
+  }
+
+  footer {
+    text-align: center;
+    padding: 24px;
+    background: #1e3a8a;
+    color: #fb923c;
+    font-size: 14px;
+  }
+
+  @media (max-width: 600px) {
+    header { flex-direction: column; gap: 14px; padding: 14px; }
+    main h2 { font-size: 30px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🐾 ŠapaCare</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Početna</a></li>
+      <li><a href="usluge.html">Usluge</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <h2>Naše veterinarske usluge</h2>
+  <p class="sub">Sve što je vašem ljubimcu potrebno, na jednom mestu.</p>
+  <div class="cards">
+    <div class="card">
+      <div class="icon">💉</div>
+      <h3>Vakcinacija</h3>
+      <p>Redovna i sezonska vakcinacija pasa, mačaka i malih životinja po važećim protokolima.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🩺</div>
+      <h3>Opšti pregled</h3>
+      <p>Detaljan klinički pregled, saveti o ishrani, ponašanju i preventivnoj zaštiti zdravlja.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🦷</div>
+      <h3>Stomatologija</h3>
+      <p>Uklanjanje kamenca, ekstrakcije i kompletna oralna higijena pod kontrolisanom anestezijom.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🔬</div>
+      <h3>Laboratorija</h3>
+      <p>Analize krvi, urina i parazitološki pregledi sa brzim rezultatima u našoj laboratoriji.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🏥</div>
+      <h3>Hirurgija</h3>
+      <p>Sterilizacija, kastracija i meka tkivna hirurgija u modernoj i sterilnoj operacionoj sali.</p>
+    </div>
+    <div class="card">
+      <div class="icon">✂️</div>
+      <h3>Grooming salon</h3>
+      <p>Kupanje, šišanje i nega krzna za vašeg ljubimca — sa puno strpljenja i ljubavi.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  &copy; 2026 ŠapaCare Veterinarska ordinacija — Sva prava zadržana
+</footer>
+
+</body>
+</html>

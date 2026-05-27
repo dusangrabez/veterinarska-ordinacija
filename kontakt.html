@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ŠapaCare — Kontakt</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
+  body { background: #fefaf4; color: #2d3748; line-height: 1.6; min-height: 100vh; display: flex; flex-direction: column; }
+
+  header {
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.15);
+  }
+  header h1 {
+    color: #fff7ed;
+    font-size: 28px;
+    letter-spacing: 1.5px;
+    font-weight: 800;
+  }
+  nav ul { list-style: none; display: flex; gap: 28px; }
+  nav a {
+    color: #fff7ed;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+  }
+  nav a:hover { background: #fb923c; color: #1e3a8a; }
+
+  main {
+    flex: 1;
+    padding: 60px 30px;
+    max-width: 600px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  main h2 {
+    text-align: center;
+    color: #1e3a8a;
+    font-size: 42px;
+    margin-bottom: 14px;
+  }
+  main .sub {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 40px;
+  }
+
+  form {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 14px;
+    border: 2px solid #dbeafe;
+    box-shadow: 0 4px 20px rgba(30, 58, 138, 0.08);
+  }
+  form label {
+    display: block;
+    margin-bottom: 6px;
+    color: #1e3a8a;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  form input, form textarea, form select {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    color: #1e293b;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+  }
+  form textarea { resize: vertical; min-height: 120px; }
+  form input:focus, form textarea:focus, form select:focus { outline: none; border-color: #fb923c; }
+  .btn {
+    background: #fb923c;
+    color: #fff;
+    border: none;
+    padding: 14px 38px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 30px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    width: 100%;
+  }
+  .btn:hover {
+    background: #ea580c;
+    transform: translateY(-2px);
+  }
+
+  .info {
+    margin-top: 30px;
+    text-align: center;
+    color: #475569;
+    font-size: 15px;
+  }
+  .info p { margin: 6px 0; }
+  .info strong { color: #1e3a8a; }
+
+  footer {
+    text-align: center;
+    padding: 24px;
+    background: #1e3a8a;
+    color: #fb923c;
+    font-size: 14px;
+  }
+
+  @media (max-width: 600px) {
+    header { flex-direction: column; gap: 14px; padding: 14px; }
+    main h2 { font-size: 30px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🐾 ŠapaCare</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Početna</a></li>
+      <li><a href="usluge.html">Usluge</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <h2>Kontaktirajte nas</h2>
+  <p class="sub">Za zakazivanje pregleda, hitne slučajeve ili pitanja — uvek smo tu za vas i vašeg ljubimca.</p>
+
+  <form onsubmit="sendMessage(event)">
+    <label>Vaše ime</label>
+    <input type="text" placeholder="Ime i prezime" required>
+
+    <label>Email</label>
+    <input type="email" placeholder="vas@email.com" required>
+
+    <label>Vrsta ljubimca</label>
+    <select required>
+      <option value="">— Izaberite —</option>
+      <option>Pas</option>
+      <option>Mačka</option>
+      <option>Glodar</option>
+      <option>Ptica</option>
+      <option>Drugo</option>
+    </select>
+
+    <label>Poruka</label>
+    <textarea placeholder="Opišite razlog kontakta..." required></textarea>
+
+    <button type="submit" class="btn">Pošalji</button>
+  </form>
+
+  <div class="info">
+    <p><strong>📍 Adresa:</strong> Ulica Ljubimaca 12, Beograd</p>
+    <p><strong>📞 Telefon:</strong> +381 64 987 6543</p>
+    <p><strong>✉️ Email:</strong> info@sapacare.rs</p>
+    <p><strong>🕒 Radno vreme:</strong> Pon–Pet 08–20h, Sub 09–14h</p>
+  </div>
+</main>
+
+<footer>
+  &copy; 2026 ŠapaCare Veterinarska ordinacija — Sva prava zadržana
+</footer>
+
+<script>
+  function sendMessage(e) {
+    e.preventDefault();
+    alert('Poruka poslata! Javićemo vam se uskoro.');
+    e.target.reset();
+  }
+</script>
+
+</body>
+</html>
